@@ -1,0 +1,32 @@
+# Local environment files
+.env
+.env.*
+!.env.example
+config/db.php
+config/*.local.php
+
+# Dependencies
+vendor/
+node_modules/
+
+# Runtime files
+storage/sessions/
+storage/logs/
+*.log
+
+# User uploads
+uploads/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Build/cache output
+dist/
+build/
+coverage/
+tmp/
+temp/
